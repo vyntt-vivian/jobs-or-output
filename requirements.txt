@@ -1,0 +1,13 @@
+pandas==3.0.5
+numpy==2.5.3
+statsmodels==0.15.0
+linearmodels==7.0
+pydynpd==0.2.2
+libpysal==4.15.0
+spreg==1.9.1
+geopandas==1.2.0
+matplotlib==3.11.2
+openpyxl==3.1.5
+scipy==1.18.1
+tabulate==0.10.0
+pillow==13.0.0
